@@ -317,6 +317,13 @@
     .contact-card a { color: #6eb8f7; font-size: .9rem; display: block; margin-bottom: 6px; }
     .contact-card a:hover { color: #fff; }
     .contact-card .phone { color: #9bbdd8; font-size: .9rem; }
+    .entity-ids {
+      display: grid; grid-template-columns: auto 1fr;
+      gap: 8px 14px; margin-bottom: 14px; font-size: .85rem;
+    }
+    .entity-ids dt { font-size: .65rem; font-weight: 700; color: #7fa5c5; text-transform: uppercase; letter-spacing: .08em; padding-top: 3px; }
+    .entity-ids dd { color: #e6eef7; line-height: 1.5; }
+    .entity-ids dd.mono { font-family: monospace; font-weight: 700; font-size: .9rem; }
 
     /* ─── Footer ────────────────────────────────────────────────────────── */
     footer {
@@ -578,6 +585,10 @@
         A purpose-built joint venture uniting two industry leaders to serve the full spectrum
         of federal IT and citizen engagement needs.
       </p>
+      <div class="member-ids" style="margin:-24px 0 40px;">
+        <div class="id-pill"><span>JV UEI</span><strong>GBV3LKQCH7Q7</strong></div>
+        <div class="id-pill"><span>JV CAGE</span><strong>15ZQ8</strong></div>
+      </div>
       <div class="members-grid">
 
         <div class="member-card">
@@ -694,6 +705,12 @@
         <div class="contact-card" style="border-color:rgba(200,149,42,.3); background:rgba(200,149,42,.07);">
           <h4 style="color:#f0c96a;">JV Entity Identifiers</h4>
           <div class="role">TTEC-Vidoori Ventures, LLC</div>
+          <dl class="entity-ids">
+            <dt>UEI</dt><dd class="mono">GBV3LKQCH7Q7</dd>
+            <dt>CAGE</dt><dd class="mono">15ZQ8</dd>
+            <dt>Address</dt><dd>4000 Garden City Dr<br />Hyattsville, MD 20785-2418</dd>
+            <dt>SAM.gov</dt><dd>Active · All Awards<br />Expires Oct 12, 2027</dd>
+          </dl>
           <a href="mailto:info@ttec-vidoori.com" style="margin-top:8px;">info@ttec-vidoori.com</a>
         </div>
 
